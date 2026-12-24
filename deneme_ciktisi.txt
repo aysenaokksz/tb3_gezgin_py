@@ -1,0 +1,40 @@
+[INFO] [1798148667.700508677] [gezgin]: Publishing Initial Pose
+[INFO] [1798148667.708306554] [gezgin]: Nav2 ve başlangıç konumu bekleniyor...
+[INFO] [1798148668.756298919] [gezgin]: amcl/get_state service not available, waiting...
+[INFO] [1798148669.768690062] [gezgin]: amcl/get_state service not available, waiting...
+[INFO] [1798148670.792943511] [gezgin]: amcl/get_state service not available, waiting...
+[INFO] [1798148671.814508621] [gezgin]: amcl/get_state service not available, waiting...
+[INFO] [1798148674.374801037] [gezgin]: Setting initial pose
+[INFO] [1798148674.377189087] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.391314594] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148674.393475680] [gezgin]: Setting initial pose
+[INFO] [1798148674.393851330] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.394458747] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148674.394735542] [gezgin]: Setting initial pose
+[INFO] [1798148674.395014465] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.397147158] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148674.399708118] [gezgin]: Setting initial pose
+[INFO] [1798148674.403625990] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.408642365] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148674.432281672] [gezgin]: Setting initial pose
+[INFO] [1798148674.436573413] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.441559134] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148674.581601869] [gezgin]: Setting initial pose
+[INFO] [1798148674.589003985] [gezgin]: Publishing Initial Pose
+[INFO] [1798148674.589868841] [gezgin]: Waiting for amcl_pose to be received
+[INFO] [1798148682.302925145] [gezgin]: Nav2 is ready for use!
+[INFO] [1798148682.304065265] [gezgin]: 1. noktaya gidiliyor: (0.5, 0.0)
+[INFO] [1798148682.305513020] [gezgin]: Navigating to goal: 0.5 0.0...
+[INFO] [1798148696.615847303] [gezgin]: 1. noktaya ulaşıldı.
+[INFO] [1798148696.616580236] [gezgin]: 2. noktaya gidiliyor: (1.5, 0.0)
+[INFO] [1798148696.617542819] [gezgin]: Navigating to goal: 1.5 0.0...
+[INFO] [1798148709.249726211] [gezgin]: 2. noktaya ulaşıldı.
+[INFO] [1798148709.262869563] [gezgin]: 3. noktaya gidiliyor: (2.5, 0.0)
+[INFO] [1798148709.271084896] [gezgin]: Navigating to goal: 2.5 0.0...
+[INFO] [1798148735.357927222] [gezgin]: 3. noktaya ulaşıldı.
+[INFO] [1798148735.359489853] [gezgin]: 4. noktaya gidiliyor: (2.5, 1.0)
+[INFO] [1798148735.360767085] [gezgin]: Navigating to goal: 2.5 1.0...
+[INFO] [1798148746.750475281] [gezgin]: 4. noktaya ulaşıldı.
+[INFO] [1798148746.761974447] [gezgin]: 5. noktaya gidiliyor: (2.5, 2.0)
+[INFO] [1798148746.763196734] [gezgin]: Navigating to goal: 2.5 2.0...
+[INFO] [1798148759.077843477] [gezgin]: 5. noktaya ulaşıldı.

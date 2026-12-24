@@ -53,3 +53,11 @@ Harita dosyaları `maps/map.pgm` ve `maps/map.yaml` içindedir. Gazebo, Navigati
 5. noktaya ulaşıldı.
 ```
 
+Denemenin tam terminal çıktısı: [deneme_ciktisi.txt](deneme_ciktisi.txt).
+
+## Gazebo ve RViz2
+
+Kaydedilen harita Navigation2 ile açıldığında Gazebo ve RViz2 görünümü:
+
+![Gazebo ve RViz2](gazebo_rviz.png)
+
